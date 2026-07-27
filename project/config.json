@@ -1,0 +1,43 @@
+{
+  "telegram": {
+    "bot_token": "8682974861:AAGVlAqEzld7FDBJ17CLUgtVU3aQW61nTQY",
+    "chat_id": "2110457744",
+    "enabled": true
+  },
+  "video": {
+    "source": "data/sample_video.mp4",
+    "frame_skip": 3,
+    "display": false,
+    "max_width": 1280
+  },
+  "detection": {
+    "model": "yolo11n.pt",
+    "fallback_model": "yolov8n.pt",
+    "confidence": 0.25,
+    "iou_threshold": 0.45,
+    "use_sahi": true,
+    "slice_height": 640,
+    "slice_width": 640,
+    "overlap_ratio": 0.2,
+    "persistence_frames": 3
+  },
+  "gps": {
+    "latitude": 28.6139,
+    "longitude": 77.209,
+    "location_name": "Defence HQ, New Delhi, India"
+  },
+  "alert": {
+    "cooldown_seconds": 30,
+    "audio_enabled": true,
+    "save_images": true
+  },
+  "dashboard": {
+    "enabled": true,
+    "port": 5000,
+    "host": "0.0.0.0"
+  },
+  "output": {
+    "images_dir": "outputs/images",
+    "logs_dir": "outputs/logs"
+  }
+}

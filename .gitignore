@@ -1,0 +1,25 @@
+# Virtual environments
+venv/
+.venv/
+env/
+project/venv/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Model weights
+*.pt
+*.pth
+*.onnx
+
+# Outputs
+runs/
+outputs/
+
